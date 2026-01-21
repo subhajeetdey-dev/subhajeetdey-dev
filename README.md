@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Welcome to my profile! I'm Subhajeet👨‍💻
 
-<!--
-**subhajeetdey-dev/subhajeetdey-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 A passionate Web Developer
 
-Here are some ideas to get you started:
+- 🌐 Full Stack Web Developer
+- 🎨 UI-Friendly Frontend Developer
+- 🛠️ Built projects like Weather App, Expense Tracker, Dashboards, etc.
+- 💻 Primary tech stack: React, Next.js, Tailwind CSS, Node.js
+- 🧩 Problem Solver & Tech Explorer
+- 📈 Focused on writing clean, scalable code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+- **Frontend:** React, Next.js, Tailwind CSS, HTML, CSS, JS  
+- **Backend:** Node.js, Express  
+- **Database:** MongoDB  
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📫 Connect with me
+
+- Email: deysubhajeetwork@gmail.com  
+- GitHub: https://github.com/subhajeetdey-dev
+
+---
+
+⭐ *“It's not over until I conquer. 🚀”*
